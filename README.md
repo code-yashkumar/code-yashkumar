@@ -10,7 +10,8 @@ Full-Stack Web Developer • Problem Solver • Lifelong Learner
 </div>
 
 <h3>
-  I'm Yash Kumar, a 3rd-year CSE student at IIIT Bhagalpur and a frontend developer who builds clean, user-focused web interfaces with React, Redux Toolkit, and vanilla JavaScript. I also bring UI/UX design sensibility to my work, currently serving as the Frontend and UI/UX Lead at DevC, IIIT Bhagalpur. I enjoy solving problems in C++ and I'm working toward becoming a well-rounded developer who combines strong frontend craft with full-stack engineering ability.
+  I'm Yash Kumar, a 3rd-year CSE student at IIIT Bhagalpur and a frontend developer who builds clean, user-focused web interfaces with React, Redux Toolkit, and vanilla JavaScript. I also bring UI/UX design sensibility to my work.</h3>
+ <h3>Currently serving as the Frontend and UI/UX Lead at DevC, IIIT Bhagalpur. I enjoy solving problems in C++ and I'm working toward becoming a well-rounded developer who combines strong frontend craft with full-stack engineering ability.
 </h3>
 
 ## 🤝 Connect With Me
