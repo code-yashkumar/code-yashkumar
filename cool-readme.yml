@@ -1,0 +1,24 @@
+# Settings: https://github.com/pedrocatalao/github-cool-readme#settings
+user: code-yashkumar
+show: [about, summary, languages, weekly, streaks]
+count:
+  private: true
+  orgs: true
+look:
+  style: floating
+  color: github
+  background: none
+cards:
+  about:
+    headline: "Hi, I'm *Yash Kumar*"
+    lines:
+      - "3rd-year CSE student at IIIT Bhagalpur"
+      - "Frontend & UI/UX Lead at DevC, IIIT Bhagalpur"
+      - "Building full-stack web apps & solving DSA in C++"
+    facts:
+      "Focus": "MERN, React, C++"
+      "Based in": "Bhagalpur, India"
+  languages:
+    other: true
+  summary:
+    ring: github
